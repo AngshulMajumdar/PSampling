@@ -1,0 +1,13 @@
+title: "PSampling"
+description: "A tree-structured framework for parallel sampling."
+author: "Angshul Majumdar"
+lang: en
+url: "https://angshulmajumdar.github.io"
+baseurl: "/PSampling"
+markdown: kramdown
+
+exclude:
+  - make_figures.py
+  - make_figures2.py
+  - requirements.txt
+  - README.md
