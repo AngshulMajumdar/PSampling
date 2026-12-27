@@ -1,0 +1,56 @@
+{
+  "nonsymmetric_reference_max_abs_error": 8.881784197001252e-16,
+  "ward_reference_max_abs_error": 7.771561172376096e-15,
+  "underflow_product_probabilities": [
+    0.2727272727273163,
+    0.7272727272726838
+  ],
+  "structural_zero_probabilities": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "reject_categorical_zero": "zero or nonfinite categorical normalizer",
+  "reject_categorical_negative": "categorical factor: nonfinite, negative, or inadmissible zero weight",
+  "reject_categorical_nonfinite": "categorical factor: nonfinite, negative, or inadmissible zero weight",
+  "reject_categorical_infinity": "categorical factor: nonfinite, negative, or inadmissible zero weight",
+  "reject_certificate_zero": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_draw_zero": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_certificate_negative": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_draw_negative": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_certificate_nonfinite": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_draw_nonfinite": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_certificate_infinity": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_draw_infinity": "child-product normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_underflow_root": "root normalizer: nonfinite, negative, or inadmissible zero weight",
+  "reject_nonfinite_stored_transfer": "stored transfer: nonfinite, negative, or inadmissible zero weight",
+  "rejected_candidate_then_exact_fallback": [
+    [
+      4,
+      null,
+      "child-product normalizer: nonfinite, negative, or inadmissible zero weight"
+    ],
+    [
+      8,
+      0.0
+    ]
+  ],
+  "reject_invalid_exact_fallback": "exact singleton fallback invalid; no samples emitted",
+  "valid_fallback_draw_shape": [
+    16,
+    5
+  ],
+  "cap48_weighted_certificate": 1.1734313956283796e-06,
+  "cap48_bridge_stochasticity": 1.3322676295501878e-15,
+  "stored_RMSE_max_abs_error": 0.0,
+  "stored_bootstrap_max_abs_error": 0.0,
+  "stored_trace_mean_max_abs_error": 0.0,
+  "preserved_files_sha256": {
+    "quartic_results.json": "cdaa0196c194a8f844727d0b00b2576ce6b5e9c79d8c6ecd8ef49f4a3246ce24",
+    "refinement_extra_results.json": "1c4b5d4877af5f88d5b972adbc28cdea8169afd0aa3a70f35ca92509aa627805",
+    "spectral_results.json": "7a070c9d5efc95a085f912da54e77bc3551541d3d112d053c120547fe3063f78",
+    "MALA_trace.npz": "fa7178cc324cd661c40839a1c65a2f74b1f30ea38f5a2d0d02376bcfc90b1314",
+    "PT_trace.npz": "aa55e6bd571740daba76a845523f0992517e0134d94fc032fea6da85623414ba"
+  },
+  "status": "passed"
+}

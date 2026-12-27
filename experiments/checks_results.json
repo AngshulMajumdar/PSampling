@@ -1,0 +1,85 @@
+{
+  "toy": [
+    {
+      "rank": 4,
+      "exact_tv": 0.056109567008156225,
+      "normalization": 0.0,
+      "C_spectral": 1.0,
+      "C_weighted": 0.2925790808326875,
+      "ratio_max": 1.4471852308359505,
+      "weighted_local_max": 0.14625958559570384,
+      "parent_rel_max": 1771122.0286090262,
+      "stochasticity": 2.220446049250313e-16,
+      "negative": 0,
+      "zero": 0,
+      "certificate_s": 0.000499991000197042
+    },
+    {
+      "rank": 6,
+      "exact_tv": 0.0006749450747914186,
+      "normalization": 2.220446049250313e-16,
+      "C_spectral": 1.0,
+      "C_weighted": 0.0013514943661133982,
+      "ratio_max": 1.0006663164972474,
+      "weighted_local_max": 0.0006756361045985816,
+      "parent_rel_max": 1771122.0286090262,
+      "stochasticity": 4.440892098500626e-16,
+      "negative": 0,
+      "zero": 0,
+      "certificate_s": 0.0003448020001997065
+    },
+    {
+      "rank": 7,
+      "exact_tv": 0.0003376012582408782,
+      "normalization": 0.0,
+      "C_spectral": 1.0,
+      "C_weighted": 0.0006755774185248535,
+      "ratio_max": 1.0006089160213862,
+      "weighted_local_max": 0.0003377478145247399,
+      "parent_rel_max": 1771122.028609026,
+      "stochasticity": 2.220446049250313e-16,
+      "negative": 0,
+      "zero": 0,
+      "certificate_s": 0.00032729900021877256
+    },
+    {
+      "rank": 8,
+      "exact_tv": 1.3412809862559495e-16,
+      "normalization": 2.220446049250313e-16,
+      "C_spectral": 0.0,
+      "C_weighted": 0.0,
+      "ratio_max": 0.0,
+      "weighted_local_max": 0.0,
+      "parent_rel_max": 0.0,
+      "stochasticity": 2.220446049250313e-16,
+      "negative": 0,
+      "zero": 0,
+      "certificate_s": 0.00038331399991875514
+    }
+  ],
+  "grid_reference": [
+    0.7139715396774984,
+    0.23395137648600806,
+    0.5
+  ],
+  "tree_reference": [
+    0.7139715237850832,
+    0.23395136774810832,
+    0.5
+  ],
+  "TT_reference": [
+    0.7135414222390908,
+    0.23325145337431685,
+    0.5000747724747786
+  ],
+  "TT_discrete_bias": [
+    -0.00043011743840759564,
+    -0.000699923111691203,
+    7.477247477860605e-05
+  ],
+  "tree_discrete_bias": [
+    -1.5892415161644635e-08,
+    -8.737899737099042e-09,
+    0.0
+  ]
+}
